@@ -1,0 +1,774 @@
+{
+  "brief": {
+    "industry": "B2B analytics software",
+    "positioning": "The calm, evidence-first analytics partner for operations teams that are tired of dashboard theatre.",
+    "archetype": "Sage",
+    "markets": [
+      "United States",
+      "United Kingdom"
+    ],
+    "languages": [
+      "English"
+    ],
+    "length_min": 5,
+    "length_max": 12,
+    "stop_words": [
+      "cloud",
+      "data",
+      "ai",
+      "ly"
+    ],
+    "count_per_territory": 8,
+    "notes": "Avoid abstract corporate language. The name must survive a spoken introduction and a small favicon."
+  },
+  "candidates": [
+    {
+      "name": "Harborline",
+      "territory": "metaphorical",
+      "rationale": "Evocative words or images connected to the positioning. Written for b2b analytics software and the sage archetype."
+    },
+    {
+      "name": "Kindred",
+      "territory": "metaphorical",
+      "rationale": "Evocative words or images connected to the positioning. Written for b2b analytics software and the sage archetype."
+    },
+    {
+      "name": "Meridian",
+      "territory": "metaphorical",
+      "rationale": "Evocative words or images connected to the positioning. Written for b2b analytics software and the sage archetype."
+    },
+    {
+      "name": "Lantern",
+      "territory": "metaphorical",
+      "rationale": "Evocative words or images connected to the positioning. Written for b2b analytics software and the sage archetype."
+    },
+    {
+      "name": "Compass",
+      "territory": "metaphorical",
+      "rationale": "Evocative words or images connected to the positioning. Written for b2b analytics software and the sage archetype."
+    },
+    {
+      "name": "Beacon",
+      "territory": "metaphorical",
+      "rationale": "Evocative words or images connected to the positioning. Written for b2b analytics software and the sage archetype."
+    },
+    {
+      "name": "Grove",
+      "territory": "metaphorical",
+      "rationale": "Evocative words or images connected to the positioning. Written for b2b analytics software and the sage archetype."
+    },
+    {
+      "name": "Atlas",
+      "territory": "metaphorical",
+      "rationale": "Evocative words or images connected to the positioning. Written for b2b analytics software and the sage archetype."
+    },
+    {
+      "name": "Brightpath",
+      "territory": "compound",
+      "rationale": "Two real words joined into a readable new whole. Written for b2b analytics software and the sage archetype."
+    },
+    {
+      "name": "Clearframe",
+      "territory": "compound",
+      "rationale": "Two real words joined into a readable new whole. Written for b2b analytics software and the sage archetype."
+    },
+    {
+      "name": "Northloop",
+      "territory": "compound",
+      "rationale": "Two real words joined into a readable new whole. Written for b2b analytics software and the sage archetype."
+    },
+    {
+      "name": "Trueform",
+      "territory": "compound",
+      "rationale": "Two real words joined into a readable new whole. Written for b2b analytics software and the sage archetype."
+    },
+    {
+      "name": "Openline",
+      "territory": "compound",
+      "rationale": "Two real words joined into a readable new whole. Written for b2b analytics software and the sage archetype."
+    },
+    {
+      "name": "Signalworks",
+      "territory": "compound",
+      "rationale": "Two real words joined into a readable new whole. Written for b2b analytics software and the sage archetype."
+    },
+    {
+      "name": "Nextchapter",
+      "territory": "compound",
+      "rationale": "Two real words joined into a readable new whole. Written for b2b analytics software and the sage archetype."
+    },
+    {
+      "name": "Commonthread",
+      "territory": "compound",
+      "rationale": "Two real words joined into a readable new whole. Written for b2b analytics software and the sage archetype."
+    },
+    {
+      "name": "Nuvia",
+      "territory": "neologism",
+      "rationale": "Invented but pronounceable words with no obvious dictionary meaning. Written for b2b analytics software and the sage archetype."
+    },
+    {
+      "name": "Lumeno",
+      "territory": "neologism",
+      "rationale": "Invented but pronounceable words with no obvious dictionary meaning. Written for b2b analytics software and the sage archetype."
+    },
+    {
+      "name": "Aveniq",
+      "territory": "neologism",
+      "rationale": "Invented but pronounceable words with no obvious dictionary meaning. Written for b2b analytics software and the sage archetype."
+    },
+    {
+      "name": "Kestrela",
+      "territory": "neologism",
+      "rationale": "Invented but pronounceable words with no obvious dictionary meaning. Written for b2b analytics software and the sage archetype."
+    },
+    {
+      "name": "Orbita",
+      "territory": "neologism",
+      "rationale": "Invented but pronounceable words with no obvious dictionary meaning. Written for b2b analytics software and the sage archetype."
+    },
+    {
+      "name": "Solvane",
+      "territory": "neologism",
+      "rationale": "Invented but pronounceable words with no obvious dictionary meaning. Written for b2b analytics software and the sage archetype."
+    },
+    {
+      "name": "Marivo",
+      "territory": "neologism",
+      "rationale": "Invented but pronounceable words with no obvious dictionary meaning. Written for b2b analytics software and the sage archetype."
+    },
+    {
+      "name": "Teralis",
+      "territory": "neologism",
+      "rationale": "Invented but pronounceable words with no obvious dictionary meaning. Written for b2b analytics software and the sage archetype."
+    },
+    {
+      "name": "Frame",
+      "territory": "descriptive",
+      "rationale": "Clear, literal names that explain the offer or audience. Written for b2b analytics software and the sage archetype."
+    },
+    {
+      "name": "Craftline",
+      "territory": "descriptive",
+      "rationale": "Clear, literal names that explain the offer or audience. Written for b2b analytics software and the sage archetype."
+    },
+    {
+      "name": "Northstudio",
+      "territory": "descriptive",
+      "rationale": "Clear, literal names that explain the offer or audience. Written for b2b analytics software and the sage archetype."
+    },
+    {
+      "name": "ClearMethod",
+      "territory": "descriptive",
+      "rationale": "Clear, literal names that explain the offer or audience. Written for b2b analytics software and the sage archetype."
+    },
+    {
+      "name": "Fieldworks",
+      "territory": "descriptive",
+      "rationale": "Clear, literal names that explain the offer or audience. Written for b2b analytics software and the sage archetype."
+    },
+    {
+      "name": "Brightwork",
+      "territory": "descriptive",
+      "rationale": "Clear, literal names that explain the offer or audience. Written for b2b analytics software and the sage archetype."
+    },
+    {
+      "name": "CalmSystems",
+      "territory": "descriptive",
+      "rationale": "Clear, literal names that explain the offer or audience. Written for b2b analytics software and the sage archetype."
+    }
+  ],
+  "scored": [
+    {
+      "name": "Kestrela",
+      "territory": "neologism",
+      "rationale": "Invented but pronounceable words with no obvious dictionary meaning. Written for b2b analytics software and the sage archetype.",
+      "score": {
+        "pronounceability": 10,
+        "memorability": 10,
+        "relevance": 8,
+        "distinctiveness": 8,
+        "linguistic_safety": 9,
+        "overall": 9.0,
+        "notes": "Heuristic baseline; confirm with the linguistic review."
+      }
+    },
+    {
+      "name": "Meridian",
+      "territory": "metaphorical",
+      "rationale": "Evocative words or images connected to the positioning. Written for b2b analytics software and the sage archetype.",
+      "score": {
+        "pronounceability": 10,
+        "memorability": 10,
+        "relevance": 8,
+        "distinctiveness": 8,
+        "linguistic_safety": 9,
+        "overall": 9.0,
+        "notes": "Heuristic baseline; confirm with the linguistic review."
+      }
+    },
+    {
+      "name": "Trueform",
+      "territory": "compound",
+      "rationale": "Two real words joined into a readable new whole. Written for b2b analytics software and the sage archetype.",
+      "score": {
+        "pronounceability": 10,
+        "memorability": 10,
+        "relevance": 8,
+        "distinctiveness": 8,
+        "linguistic_safety": 9,
+        "overall": 9.0,
+        "notes": "Heuristic baseline; confirm with the linguistic review."
+      }
+    },
+    {
+      "name": "Aveniq",
+      "territory": "neologism",
+      "rationale": "Invented but pronounceable words with no obvious dictionary meaning. Written for b2b analytics software and the sage archetype.",
+      "score": {
+        "pronounceability": 9,
+        "memorability": 10,
+        "relevance": 8,
+        "distinctiveness": 8,
+        "linguistic_safety": 9,
+        "overall": 8.8,
+        "notes": "Heuristic baseline; confirm with the linguistic review."
+      }
+    },
+    {
+      "name": "Beacon",
+      "territory": "metaphorical",
+      "rationale": "Evocative words or images connected to the positioning. Written for b2b analytics software and the sage archetype.",
+      "score": {
+        "pronounceability": 9,
+        "memorability": 10,
+        "relevance": 8,
+        "distinctiveness": 8,
+        "linguistic_safety": 9,
+        "overall": 8.8,
+        "notes": "Heuristic baseline; confirm with the linguistic review."
+      }
+    },
+    {
+      "name": "Clearframe",
+      "territory": "compound",
+      "rationale": "Two real words joined into a readable new whole. Written for b2b analytics software and the sage archetype.",
+      "score": {
+        "pronounceability": 9,
+        "memorability": 10,
+        "relevance": 8,
+        "distinctiveness": 8,
+        "linguistic_safety": 9,
+        "overall": 8.8,
+        "notes": "Heuristic baseline; confirm with the linguistic review."
+      }
+    },
+    {
+      "name": "Compass",
+      "territory": "metaphorical",
+      "rationale": "Evocative words or images connected to the positioning. Written for b2b analytics software and the sage archetype.",
+      "score": {
+        "pronounceability": 9,
+        "memorability": 10,
+        "relevance": 8,
+        "distinctiveness": 8,
+        "linguistic_safety": 9,
+        "overall": 8.8,
+        "notes": "Heuristic baseline; confirm with the linguistic review."
+      }
+    },
+    {
+      "name": "Kindred",
+      "territory": "metaphorical",
+      "rationale": "Evocative words or images connected to the positioning. Written for b2b analytics software and the sage archetype.",
+      "score": {
+        "pronounceability": 9,
+        "memorability": 10,
+        "relevance": 8,
+        "distinctiveness": 8,
+        "linguistic_safety": 9,
+        "overall": 8.8,
+        "notes": "Heuristic baseline; confirm with the linguistic review."
+      }
+    },
+    {
+      "name": "Lantern",
+      "territory": "metaphorical",
+      "rationale": "Evocative words or images connected to the positioning. Written for b2b analytics software and the sage archetype.",
+      "score": {
+        "pronounceability": 9,
+        "memorability": 10,
+        "relevance": 8,
+        "distinctiveness": 8,
+        "linguistic_safety": 9,
+        "overall": 8.8,
+        "notes": "Heuristic baseline; confirm with the linguistic review."
+      }
+    },
+    {
+      "name": "Lumeno",
+      "territory": "neologism",
+      "rationale": "Invented but pronounceable words with no obvious dictionary meaning. Written for b2b analytics software and the sage archetype.",
+      "score": {
+        "pronounceability": 9,
+        "memorability": 10,
+        "relevance": 8,
+        "distinctiveness": 8,
+        "linguistic_safety": 9,
+        "overall": 8.8,
+        "notes": "Heuristic baseline; confirm with the linguistic review."
+      }
+    },
+    {
+      "name": "Marivo",
+      "territory": "neologism",
+      "rationale": "Invented but pronounceable words with no obvious dictionary meaning. Written for b2b analytics software and the sage archetype.",
+      "score": {
+        "pronounceability": 9,
+        "memorability": 10,
+        "relevance": 8,
+        "distinctiveness": 8,
+        "linguistic_safety": 9,
+        "overall": 8.8,
+        "notes": "Heuristic baseline; confirm with the linguistic review."
+      }
+    },
+    {
+      "name": "Orbita",
+      "territory": "neologism",
+      "rationale": "Invented but pronounceable words with no obvious dictionary meaning. Written for b2b analytics software and the sage archetype.",
+      "score": {
+        "pronounceability": 9,
+        "memorability": 10,
+        "relevance": 8,
+        "distinctiveness": 8,
+        "linguistic_safety": 9,
+        "overall": 8.8,
+        "notes": "Heuristic baseline; confirm with the linguistic review."
+      }
+    },
+    {
+      "name": "Solvane",
+      "territory": "neologism",
+      "rationale": "Invented but pronounceable words with no obvious dictionary meaning. Written for b2b analytics software and the sage archetype.",
+      "score": {
+        "pronounceability": 9,
+        "memorability": 10,
+        "relevance": 8,
+        "distinctiveness": 8,
+        "linguistic_safety": 9,
+        "overall": 8.8,
+        "notes": "Heuristic baseline; confirm with the linguistic review."
+      }
+    },
+    {
+      "name": "Teralis",
+      "territory": "neologism",
+      "rationale": "Invented but pronounceable words with no obvious dictionary meaning. Written for b2b analytics software and the sage archetype.",
+      "score": {
+        "pronounceability": 9,
+        "memorability": 10,
+        "relevance": 8,
+        "distinctiveness": 8,
+        "linguistic_safety": 9,
+        "overall": 8.8,
+        "notes": "Heuristic baseline; confirm with the linguistic review."
+      }
+    },
+    {
+      "name": "Openline",
+      "territory": "compound",
+      "rationale": "Two real words joined into a readable new whole. Written for b2b analytics software and the sage archetype.",
+      "score": {
+        "pronounceability": 10,
+        "memorability": 9,
+        "relevance": 8,
+        "distinctiveness": 8,
+        "linguistic_safety": 9,
+        "overall": 8.75,
+        "notes": "Heuristic baseline; confirm with the linguistic review."
+      }
+    },
+    {
+      "name": "Atlas",
+      "territory": "metaphorical",
+      "rationale": "Evocative words or images connected to the positioning. Written for b2b analytics software and the sage archetype.",
+      "score": {
+        "pronounceability": 8,
+        "memorability": 10,
+        "relevance": 8,
+        "distinctiveness": 8,
+        "linguistic_safety": 9,
+        "overall": 8.6,
+        "notes": "Heuristic baseline; confirm with the linguistic review."
+      }
+    },
+    {
+      "name": "Brightpath",
+      "territory": "compound",
+      "rationale": "Two real words joined into a readable new whole. Written for b2b analytics software and the sage archetype.",
+      "score": {
+        "pronounceability": 8,
+        "memorability": 10,
+        "relevance": 8,
+        "distinctiveness": 8,
+        "linguistic_safety": 9,
+        "overall": 8.6,
+        "notes": "Heuristic baseline; confirm with the linguistic review."
+      }
+    },
+    {
+      "name": "Craftline",
+      "territory": "descriptive",
+      "rationale": "Clear, literal names that explain the offer or audience. Written for b2b analytics software and the sage archetype.",
+      "score": {
+        "pronounceability": 9,
+        "memorability": 10,
+        "relevance": 8,
+        "distinctiveness": 7,
+        "linguistic_safety": 9,
+        "overall": 8.6,
+        "notes": "Heuristic baseline; confirm with the linguistic review."
+      }
+    },
+    {
+      "name": "Fieldworks",
+      "territory": "descriptive",
+      "rationale": "Clear, literal names that explain the offer or audience. Written for b2b analytics software and the sage archetype.",
+      "score": {
+        "pronounceability": 9,
+        "memorability": 10,
+        "relevance": 8,
+        "distinctiveness": 7,
+        "linguistic_safety": 9,
+        "overall": 8.6,
+        "notes": "Heuristic baseline; confirm with the linguistic review."
+      }
+    },
+    {
+      "name": "Grove",
+      "territory": "metaphorical",
+      "rationale": "Evocative words or images connected to the positioning. Written for b2b analytics software and the sage archetype.",
+      "score": {
+        "pronounceability": 8,
+        "memorability": 10,
+        "relevance": 8,
+        "distinctiveness": 8,
+        "linguistic_safety": 9,
+        "overall": 8.6,
+        "notes": "Heuristic baseline; confirm with the linguistic review."
+      }
+    },
+    {
+      "name": "Northloop",
+      "territory": "compound",
+      "rationale": "Two real words joined into a readable new whole. Written for b2b analytics software and the sage archetype.",
+      "score": {
+        "pronounceability": 8,
+        "memorability": 10,
+        "relevance": 8,
+        "distinctiveness": 8,
+        "linguistic_safety": 9,
+        "overall": 8.6,
+        "notes": "Heuristic baseline; confirm with the linguistic review."
+      }
+    },
+    {
+      "name": "Nuvia",
+      "territory": "neologism",
+      "rationale": "Invented but pronounceable words with no obvious dictionary meaning. Written for b2b analytics software and the sage archetype.",
+      "score": {
+        "pronounceability": 8,
+        "memorability": 10,
+        "relevance": 8,
+        "distinctiveness": 8,
+        "linguistic_safety": 9,
+        "overall": 8.6,
+        "notes": "Heuristic baseline; confirm with the linguistic review."
+      }
+    },
+    {
+      "name": "Signalworks",
+      "territory": "compound",
+      "rationale": "Two real words joined into a readable new whole. Written for b2b analytics software and the sage archetype.",
+      "score": {
+        "pronounceability": 8,
+        "memorability": 10,
+        "relevance": 8,
+        "distinctiveness": 8,
+        "linguistic_safety": 9,
+        "overall": 8.6,
+        "notes": "Heuristic baseline; confirm with the linguistic review."
+      }
+    },
+    {
+      "name": "Brightwork",
+      "territory": "descriptive",
+      "rationale": "Clear, literal names that explain the offer or audience. Written for b2b analytics software and the sage archetype.",
+      "score": {
+        "pronounceability": 8,
+        "memorability": 10,
+        "relevance": 8,
+        "distinctiveness": 7,
+        "linguistic_safety": 9,
+        "overall": 8.4,
+        "notes": "Heuristic baseline; confirm with the linguistic review."
+      }
+    },
+    {
+      "name": "CalmSystems",
+      "territory": "descriptive",
+      "rationale": "Clear, literal names that explain the offer or audience. Written for b2b analytics software and the sage archetype.",
+      "score": {
+        "pronounceability": 8,
+        "memorability": 10,
+        "relevance": 8,
+        "distinctiveness": 7,
+        "linguistic_safety": 9,
+        "overall": 8.4,
+        "notes": "Heuristic baseline; confirm with the linguistic review."
+      }
+    },
+    {
+      "name": "ClearMethod",
+      "territory": "descriptive",
+      "rationale": "Clear, literal names that explain the offer or audience. Written for b2b analytics software and the sage archetype.",
+      "score": {
+        "pronounceability": 8,
+        "memorability": 10,
+        "relevance": 8,
+        "distinctiveness": 7,
+        "linguistic_safety": 9,
+        "overall": 8.4,
+        "notes": "Heuristic baseline; confirm with the linguistic review."
+      }
+    },
+    {
+      "name": "Frame",
+      "territory": "descriptive",
+      "rationale": "Clear, literal names that explain the offer or audience. Written for b2b analytics software and the sage archetype.",
+      "score": {
+        "pronounceability": 8,
+        "memorability": 10,
+        "relevance": 8,
+        "distinctiveness": 7,
+        "linguistic_safety": 9,
+        "overall": 8.4,
+        "notes": "Heuristic baseline; confirm with the linguistic review."
+      }
+    },
+    {
+      "name": "Nextchapter",
+      "territory": "compound",
+      "rationale": "Two real words joined into a readable new whole. Written for b2b analytics software and the sage archetype.",
+      "score": {
+        "pronounceability": 7,
+        "memorability": 10,
+        "relevance": 8,
+        "distinctiveness": 8,
+        "linguistic_safety": 9,
+        "overall": 8.4,
+        "notes": "Heuristic baseline; confirm with the linguistic review."
+      }
+    },
+    {
+      "name": "Harborline",
+      "territory": "metaphorical",
+      "rationale": "Evocative words or images connected to the positioning. Written for b2b analytics software and the sage archetype.",
+      "score": {
+        "pronounceability": 9,
+        "memorability": 8,
+        "relevance": 8,
+        "distinctiveness": 8,
+        "linguistic_safety": 9,
+        "overall": 8.3,
+        "notes": "Heuristic baseline; confirm with the linguistic review."
+      }
+    },
+    {
+      "name": "Northstudio",
+      "territory": "descriptive",
+      "rationale": "Clear, literal names that explain the offer or audience. Written for b2b analytics software and the sage archetype.",
+      "score": {
+        "pronounceability": 6,
+        "memorability": 10,
+        "relevance": 8,
+        "distinctiveness": 7,
+        "linguistic_safety": 9,
+        "overall": 8.0,
+        "notes": "Heuristic baseline; confirm with the linguistic review."
+      }
+    },
+    {
+      "name": "Commonthread",
+      "territory": "compound",
+      "rationale": "Two real words joined into a readable new whole. Written for b2b analytics software and the sage archetype.",
+      "score": {
+        "pronounceability": 6,
+        "memorability": 9,
+        "relevance": 8,
+        "distinctiveness": 8,
+        "linguistic_safety": 9,
+        "overall": 7.95,
+        "notes": "Heuristic baseline; confirm with the linguistic review."
+      }
+    }
+  ],
+  "availability": {
+    "Harborline": {
+      "com": "resolves",
+      "ai": "resolves",
+      "io": "no_record"
+    },
+    "Kindred": {
+      "com": "resolves",
+      "ai": "resolves",
+      "io": "resolves"
+    },
+    "Meridian": {
+      "com": "resolves",
+      "ai": "resolves",
+      "io": "resolves"
+    },
+    "Lantern": {
+      "com": "resolves",
+      "ai": "resolves",
+      "io": "resolves"
+    },
+    "Compass": {
+      "com": "resolves",
+      "ai": "resolves",
+      "io": "resolves"
+    },
+    "Beacon": {
+      "com": "resolves",
+      "ai": "resolves",
+      "io": "resolves"
+    },
+    "Grove": {
+      "com": "resolves",
+      "ai": "resolves",
+      "io": "resolves"
+    },
+    "Atlas": {
+      "com": "resolves",
+      "ai": "resolves",
+      "io": "resolves"
+    },
+    "Brightpath": {
+      "com": "resolves",
+      "ai": "resolves",
+      "io": "resolves"
+    },
+    "Clearframe": {
+      "com": "resolves",
+      "ai": "resolves",
+      "io": "no_record"
+    },
+    "Northloop": {
+      "com": "resolves",
+      "ai": "resolves",
+      "io": "resolves"
+    },
+    "Trueform": {
+      "com": "resolves",
+      "ai": "resolves",
+      "io": "resolves"
+    },
+    "Openline": {
+      "com": "resolves",
+      "ai": "resolves",
+      "io": "no_record"
+    },
+    "Signalworks": {
+      "com": "no_record",
+      "ai": "resolves",
+      "io": "no_record"
+    },
+    "Nextchapter": {
+      "com": "timeout",
+      "ai": "resolves",
+      "io": "resolves"
+    },
+    "Commonthread": {
+      "com": "resolves",
+      "ai": "resolves",
+      "io": "resolves"
+    },
+    "Nuvia": {
+      "com": "resolves",
+      "ai": "resolves",
+      "io": "resolves"
+    },
+    "Lumeno": {
+      "com": "resolves",
+      "ai": "resolves",
+      "io": "resolves"
+    },
+    "Aveniq": {
+      "com": "no_record",
+      "ai": "resolves",
+      "io": "resolves"
+    },
+    "Kestrela": {
+      "com": "resolves",
+      "ai": "no_record",
+      "io": "no_record"
+    },
+    "Orbita": {
+      "com": "resolves",
+      "ai": "resolves",
+      "io": "resolves"
+    },
+    "Solvane": {
+      "com": "resolves",
+      "ai": "resolves",
+      "io": "resolves"
+    },
+    "Marivo": {
+      "com": "resolves",
+      "ai": "no_record",
+      "io": "resolves"
+    },
+    "Teralis": {
+      "com": "no_record",
+      "ai": "resolves",
+      "io": "resolves"
+    },
+    "Frame": {
+      "com": "resolves",
+      "ai": "resolves",
+      "io": "resolves"
+    },
+    "Craftline": {
+      "com": "resolves",
+      "ai": "resolves",
+      "io": "no_record"
+    },
+    "Northstudio": {
+      "com": "resolves",
+      "ai": "resolves",
+      "io": "resolves"
+    },
+    "ClearMethod": {
+      "com": "resolves",
+      "ai": "resolves",
+      "io": "resolves"
+    },
+    "Fieldworks": {
+      "com": "resolves",
+      "ai": "resolves",
+      "io": "no_record"
+    },
+    "Brightwork": {
+      "com": "resolves",
+      "ai": "resolves",
+      "io": "resolves"
+    },
+    "CalmSystems": {
+      "com": "resolves",
+      "ai": "no_record",
+      "io": "no_record"
+    }
+  }
+}

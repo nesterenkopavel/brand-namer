@@ -1,0 +1,17 @@
+industry: B2B analytics software
+positioning: The calm, evidence-first analytics partner for operations teams that are tired of dashboard theatre.
+archetype: Sage
+markets:
+  - United States
+  - United Kingdom
+languages:
+  - English
+length_min: 5
+length_max: 12
+stop_words:
+  - cloud
+  - data
+  - ai
+  - ly
+count_per_territory: 8
+notes: Avoid abstract corporate language. The name must survive a spoken introduction and a small favicon.

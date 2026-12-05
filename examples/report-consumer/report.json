@@ -1,0 +1,535 @@
+{
+  "brief": {
+    "industry": "Specialty coffee subscription",
+    "positioning": "A curious, low-friction way for home brewers to explore small roasters without buying a whole bag blind.",
+    "archetype": "Explorer",
+    "markets": [
+      "United States",
+      "Germany"
+    ],
+    "languages": [
+      "English",
+      "German"
+    ],
+    "length_min": 5,
+    "length_max": 10,
+    "stop_words": [
+      "coffee",
+      "bean",
+      "cup",
+      "roast"
+    ],
+    "count_per_territory": 6,
+    "notes": "Warm but not cute. Avoid Italian-sounding clichés and anything that reads as a cafe chain."
+  },
+  "candidates": [
+    {
+      "name": "Harborline",
+      "territory": "metaphorical",
+      "rationale": "Evocative words or images connected to the positioning. Written for specialty coffee subscription and the explorer archetype."
+    },
+    {
+      "name": "Kindred",
+      "territory": "metaphorical",
+      "rationale": "Evocative words or images connected to the positioning. Written for specialty coffee subscription and the explorer archetype."
+    },
+    {
+      "name": "Meridian",
+      "territory": "metaphorical",
+      "rationale": "Evocative words or images connected to the positioning. Written for specialty coffee subscription and the explorer archetype."
+    },
+    {
+      "name": "Lantern",
+      "territory": "metaphorical",
+      "rationale": "Evocative words or images connected to the positioning. Written for specialty coffee subscription and the explorer archetype."
+    },
+    {
+      "name": "Compass",
+      "territory": "metaphorical",
+      "rationale": "Evocative words or images connected to the positioning. Written for specialty coffee subscription and the explorer archetype."
+    },
+    {
+      "name": "Beacon",
+      "territory": "metaphorical",
+      "rationale": "Evocative words or images connected to the positioning. Written for specialty coffee subscription and the explorer archetype."
+    },
+    {
+      "name": "Brightpath",
+      "territory": "compound",
+      "rationale": "Two real words joined into a readable new whole. Written for specialty coffee subscription and the explorer archetype."
+    },
+    {
+      "name": "Clearframe",
+      "territory": "compound",
+      "rationale": "Two real words joined into a readable new whole. Written for specialty coffee subscription and the explorer archetype."
+    },
+    {
+      "name": "Northloop",
+      "territory": "compound",
+      "rationale": "Two real words joined into a readable new whole. Written for specialty coffee subscription and the explorer archetype."
+    },
+    {
+      "name": "Trueform",
+      "territory": "compound",
+      "rationale": "Two real words joined into a readable new whole. Written for specialty coffee subscription and the explorer archetype."
+    },
+    {
+      "name": "Openline",
+      "territory": "compound",
+      "rationale": "Two real words joined into a readable new whole. Written for specialty coffee subscription and the explorer archetype."
+    },
+    {
+      "name": "Nuvia",
+      "territory": "neologism",
+      "rationale": "Invented but pronounceable words with no obvious dictionary meaning. Written for specialty coffee subscription and the explorer archetype."
+    },
+    {
+      "name": "Lumeno",
+      "territory": "neologism",
+      "rationale": "Invented but pronounceable words with no obvious dictionary meaning. Written for specialty coffee subscription and the explorer archetype."
+    },
+    {
+      "name": "Aveniq",
+      "territory": "neologism",
+      "rationale": "Invented but pronounceable words with no obvious dictionary meaning. Written for specialty coffee subscription and the explorer archetype."
+    },
+    {
+      "name": "Kestrela",
+      "territory": "neologism",
+      "rationale": "Invented but pronounceable words with no obvious dictionary meaning. Written for specialty coffee subscription and the explorer archetype."
+    },
+    {
+      "name": "Orbita",
+      "territory": "neologism",
+      "rationale": "Invented but pronounceable words with no obvious dictionary meaning. Written for specialty coffee subscription and the explorer archetype."
+    },
+    {
+      "name": "Solvane",
+      "territory": "neologism",
+      "rationale": "Invented but pronounceable words with no obvious dictionary meaning. Written for specialty coffee subscription and the explorer archetype."
+    },
+    {
+      "name": "Frame",
+      "territory": "descriptive",
+      "rationale": "Clear, literal names that explain the offer or audience. Written for specialty coffee subscription and the explorer archetype."
+    },
+    {
+      "name": "Plainworks",
+      "territory": "descriptive",
+      "rationale": "Clear, literal names that explain the offer or audience. Written for specialty coffee subscription and the explorer archetype."
+    },
+    {
+      "name": "Craftline",
+      "territory": "descriptive",
+      "rationale": "Clear, literal names that explain the offer or audience. Written for specialty coffee subscription and the explorer archetype."
+    },
+    {
+      "name": "Fieldworks",
+      "territory": "descriptive",
+      "rationale": "Clear, literal names that explain the offer or audience. Written for specialty coffee subscription and the explorer archetype."
+    }
+  ],
+  "scored": [
+    {
+      "name": "Kestrela",
+      "territory": "neologism",
+      "rationale": "Invented but pronounceable words with no obvious dictionary meaning. Written for specialty coffee subscription and the explorer archetype.",
+      "score": {
+        "pronounceability": 10,
+        "memorability": 10,
+        "relevance": 8,
+        "distinctiveness": 8,
+        "linguistic_safety": 9,
+        "overall": 9.0,
+        "notes": "Heuristic baseline; confirm with the linguistic review."
+      }
+    },
+    {
+      "name": "Meridian",
+      "territory": "metaphorical",
+      "rationale": "Evocative words or images connected to the positioning. Written for specialty coffee subscription and the explorer archetype.",
+      "score": {
+        "pronounceability": 10,
+        "memorability": 10,
+        "relevance": 8,
+        "distinctiveness": 8,
+        "linguistic_safety": 9,
+        "overall": 9.0,
+        "notes": "Heuristic baseline; confirm with the linguistic review."
+      }
+    },
+    {
+      "name": "Trueform",
+      "territory": "compound",
+      "rationale": "Two real words joined into a readable new whole. Written for specialty coffee subscription and the explorer archetype.",
+      "score": {
+        "pronounceability": 10,
+        "memorability": 10,
+        "relevance": 8,
+        "distinctiveness": 8,
+        "linguistic_safety": 9,
+        "overall": 9.0,
+        "notes": "Heuristic baseline; confirm with the linguistic review."
+      }
+    },
+    {
+      "name": "Aveniq",
+      "territory": "neologism",
+      "rationale": "Invented but pronounceable words with no obvious dictionary meaning. Written for specialty coffee subscription and the explorer archetype.",
+      "score": {
+        "pronounceability": 9,
+        "memorability": 10,
+        "relevance": 8,
+        "distinctiveness": 8,
+        "linguistic_safety": 9,
+        "overall": 8.8,
+        "notes": "Heuristic baseline; confirm with the linguistic review."
+      }
+    },
+    {
+      "name": "Beacon",
+      "territory": "metaphorical",
+      "rationale": "Evocative words or images connected to the positioning. Written for specialty coffee subscription and the explorer archetype.",
+      "score": {
+        "pronounceability": 9,
+        "memorability": 10,
+        "relevance": 8,
+        "distinctiveness": 8,
+        "linguistic_safety": 9,
+        "overall": 8.8,
+        "notes": "Heuristic baseline; confirm with the linguistic review."
+      }
+    },
+    {
+      "name": "Clearframe",
+      "territory": "compound",
+      "rationale": "Two real words joined into a readable new whole. Written for specialty coffee subscription and the explorer archetype.",
+      "score": {
+        "pronounceability": 9,
+        "memorability": 10,
+        "relevance": 8,
+        "distinctiveness": 8,
+        "linguistic_safety": 9,
+        "overall": 8.8,
+        "notes": "Heuristic baseline; confirm with the linguistic review."
+      }
+    },
+    {
+      "name": "Compass",
+      "territory": "metaphorical",
+      "rationale": "Evocative words or images connected to the positioning. Written for specialty coffee subscription and the explorer archetype.",
+      "score": {
+        "pronounceability": 9,
+        "memorability": 10,
+        "relevance": 8,
+        "distinctiveness": 8,
+        "linguistic_safety": 9,
+        "overall": 8.8,
+        "notes": "Heuristic baseline; confirm with the linguistic review."
+      }
+    },
+    {
+      "name": "Kindred",
+      "territory": "metaphorical",
+      "rationale": "Evocative words or images connected to the positioning. Written for specialty coffee subscription and the explorer archetype.",
+      "score": {
+        "pronounceability": 9,
+        "memorability": 10,
+        "relevance": 8,
+        "distinctiveness": 8,
+        "linguistic_safety": 9,
+        "overall": 8.8,
+        "notes": "Heuristic baseline; confirm with the linguistic review."
+      }
+    },
+    {
+      "name": "Lantern",
+      "territory": "metaphorical",
+      "rationale": "Evocative words or images connected to the positioning. Written for specialty coffee subscription and the explorer archetype.",
+      "score": {
+        "pronounceability": 9,
+        "memorability": 10,
+        "relevance": 8,
+        "distinctiveness": 8,
+        "linguistic_safety": 9,
+        "overall": 8.8,
+        "notes": "Heuristic baseline; confirm with the linguistic review."
+      }
+    },
+    {
+      "name": "Lumeno",
+      "territory": "neologism",
+      "rationale": "Invented but pronounceable words with no obvious dictionary meaning. Written for specialty coffee subscription and the explorer archetype.",
+      "score": {
+        "pronounceability": 9,
+        "memorability": 10,
+        "relevance": 8,
+        "distinctiveness": 8,
+        "linguistic_safety": 9,
+        "overall": 8.8,
+        "notes": "Heuristic baseline; confirm with the linguistic review."
+      }
+    },
+    {
+      "name": "Orbita",
+      "territory": "neologism",
+      "rationale": "Invented but pronounceable words with no obvious dictionary meaning. Written for specialty coffee subscription and the explorer archetype.",
+      "score": {
+        "pronounceability": 9,
+        "memorability": 10,
+        "relevance": 8,
+        "distinctiveness": 8,
+        "linguistic_safety": 9,
+        "overall": 8.8,
+        "notes": "Heuristic baseline; confirm with the linguistic review."
+      }
+    },
+    {
+      "name": "Solvane",
+      "territory": "neologism",
+      "rationale": "Invented but pronounceable words with no obvious dictionary meaning. Written for specialty coffee subscription and the explorer archetype.",
+      "score": {
+        "pronounceability": 9,
+        "memorability": 10,
+        "relevance": 8,
+        "distinctiveness": 8,
+        "linguistic_safety": 9,
+        "overall": 8.8,
+        "notes": "Heuristic baseline; confirm with the linguistic review."
+      }
+    },
+    {
+      "name": "Openline",
+      "territory": "compound",
+      "rationale": "Two real words joined into a readable new whole. Written for specialty coffee subscription and the explorer archetype.",
+      "score": {
+        "pronounceability": 10,
+        "memorability": 9,
+        "relevance": 8,
+        "distinctiveness": 8,
+        "linguistic_safety": 9,
+        "overall": 8.75,
+        "notes": "Heuristic baseline; confirm with the linguistic review."
+      }
+    },
+    {
+      "name": "Brightpath",
+      "territory": "compound",
+      "rationale": "Two real words joined into a readable new whole. Written for specialty coffee subscription and the explorer archetype.",
+      "score": {
+        "pronounceability": 8,
+        "memorability": 10,
+        "relevance": 8,
+        "distinctiveness": 8,
+        "linguistic_safety": 9,
+        "overall": 8.6,
+        "notes": "Heuristic baseline; confirm with the linguistic review."
+      }
+    },
+    {
+      "name": "Craftline",
+      "territory": "descriptive",
+      "rationale": "Clear, literal names that explain the offer or audience. Written for specialty coffee subscription and the explorer archetype.",
+      "score": {
+        "pronounceability": 9,
+        "memorability": 10,
+        "relevance": 8,
+        "distinctiveness": 7,
+        "linguistic_safety": 9,
+        "overall": 8.6,
+        "notes": "Heuristic baseline; confirm with the linguistic review."
+      }
+    },
+    {
+      "name": "Fieldworks",
+      "territory": "descriptive",
+      "rationale": "Clear, literal names that explain the offer or audience. Written for specialty coffee subscription and the explorer archetype.",
+      "score": {
+        "pronounceability": 9,
+        "memorability": 10,
+        "relevance": 8,
+        "distinctiveness": 7,
+        "linguistic_safety": 9,
+        "overall": 8.6,
+        "notes": "Heuristic baseline; confirm with the linguistic review."
+      }
+    },
+    {
+      "name": "Northloop",
+      "territory": "compound",
+      "rationale": "Two real words joined into a readable new whole. Written for specialty coffee subscription and the explorer archetype.",
+      "score": {
+        "pronounceability": 8,
+        "memorability": 10,
+        "relevance": 8,
+        "distinctiveness": 8,
+        "linguistic_safety": 9,
+        "overall": 8.6,
+        "notes": "Heuristic baseline; confirm with the linguistic review."
+      }
+    },
+    {
+      "name": "Nuvia",
+      "territory": "neologism",
+      "rationale": "Invented but pronounceable words with no obvious dictionary meaning. Written for specialty coffee subscription and the explorer archetype.",
+      "score": {
+        "pronounceability": 8,
+        "memorability": 10,
+        "relevance": 8,
+        "distinctiveness": 8,
+        "linguistic_safety": 9,
+        "overall": 8.6,
+        "notes": "Heuristic baseline; confirm with the linguistic review."
+      }
+    },
+    {
+      "name": "Plainworks",
+      "territory": "descriptive",
+      "rationale": "Clear, literal names that explain the offer or audience. Written for specialty coffee subscription and the explorer archetype.",
+      "score": {
+        "pronounceability": 9,
+        "memorability": 10,
+        "relevance": 8,
+        "distinctiveness": 7,
+        "linguistic_safety": 9,
+        "overall": 8.6,
+        "notes": "Heuristic baseline; confirm with the linguistic review."
+      }
+    },
+    {
+      "name": "Frame",
+      "territory": "descriptive",
+      "rationale": "Clear, literal names that explain the offer or audience. Written for specialty coffee subscription and the explorer archetype.",
+      "score": {
+        "pronounceability": 8,
+        "memorability": 10,
+        "relevance": 8,
+        "distinctiveness": 7,
+        "linguistic_safety": 9,
+        "overall": 8.4,
+        "notes": "Heuristic baseline; confirm with the linguistic review."
+      }
+    },
+    {
+      "name": "Harborline",
+      "territory": "metaphorical",
+      "rationale": "Evocative words or images connected to the positioning. Written for specialty coffee subscription and the explorer archetype.",
+      "score": {
+        "pronounceability": 9,
+        "memorability": 8,
+        "relevance": 8,
+        "distinctiveness": 8,
+        "linguistic_safety": 9,
+        "overall": 8.3,
+        "notes": "Heuristic baseline; confirm with the linguistic review."
+      }
+    }
+  ],
+  "availability": {
+    "Harborline": {
+      "com": "resolves",
+      "ai": "resolves",
+      "io": "no_record"
+    },
+    "Kindred": {
+      "com": "resolves",
+      "ai": "resolves",
+      "io": "resolves"
+    },
+    "Meridian": {
+      "com": "resolves",
+      "ai": "resolves",
+      "io": "resolves"
+    },
+    "Lantern": {
+      "com": "resolves",
+      "ai": "resolves",
+      "io": "resolves"
+    },
+    "Compass": {
+      "com": "resolves",
+      "ai": "resolves",
+      "io": "resolves"
+    },
+    "Beacon": {
+      "com": "resolves",
+      "ai": "resolves",
+      "io": "resolves"
+    },
+    "Brightpath": {
+      "com": "resolves",
+      "ai": "resolves",
+      "io": "resolves"
+    },
+    "Clearframe": {
+      "com": "resolves",
+      "ai": "resolves",
+      "io": "no_record"
+    },
+    "Northloop": {
+      "com": "resolves",
+      "ai": "resolves",
+      "io": "resolves"
+    },
+    "Trueform": {
+      "com": "resolves",
+      "ai": "resolves",
+      "io": "resolves"
+    },
+    "Openline": {
+      "com": "resolves",
+      "ai": "resolves",
+      "io": "no_record"
+    },
+    "Nuvia": {
+      "com": "resolves",
+      "ai": "resolves",
+      "io": "resolves"
+    },
+    "Lumeno": {
+      "com": "resolves",
+      "ai": "resolves",
+      "io": "resolves"
+    },
+    "Aveniq": {
+      "com": "no_record",
+      "ai": "resolves",
+      "io": "resolves"
+    },
+    "Kestrela": {
+      "com": "resolves",
+      "ai": "no_record",
+      "io": "no_record"
+    },
+    "Orbita": {
+      "com": "resolves",
+      "ai": "resolves",
+      "io": "resolves"
+    },
+    "Solvane": {
+      "com": "resolves",
+      "ai": "resolves",
+      "io": "resolves"
+    },
+    "Frame": {
+      "com": "resolves",
+      "ai": "resolves",
+      "io": "resolves"
+    },
+    "Plainworks": {
+      "com": "resolves",
+      "ai": "resolves",
+      "io": "resolves"
+    },
+    "Craftline": {
+      "com": "resolves",
+      "ai": "resolves",
+      "io": "no_record"
+    },
+    "Fieldworks": {
+      "com": "resolves",
+      "ai": "resolves",
+      "io": "no_record"
+    }
+  }
+}

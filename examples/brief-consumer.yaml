@@ -1,0 +1,18 @@
+industry: Specialty coffee subscription
+positioning: A curious, low-friction way for home brewers to explore small roasters without buying a whole bag blind.
+archetype: Explorer
+markets:
+  - United States
+  - Germany
+languages:
+  - English
+  - German
+length_min: 5
+length_max: 10
+stop_words:
+  - coffee
+  - bean
+  - cup
+  - roast
+count_per_territory: 6
+notes: Warm but not cute. Avoid Italian-sounding clichés and anything that reads as a cafe chain.
