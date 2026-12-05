@@ -72,6 +72,36 @@ pytest -q
 Open `http://127.0.0.1:8000`. The generated report is written to
 `out/saas/report.md` and `out/saas/report.json`.
 
+## Sample Output
+
+Running the offline demo against `examples/brief-saas.yaml`:
+
+```text
+$ brand-namer run examples/brief-saas.yaml --offline --out out/saas
+Name              Territory        Overall
+------------------------------------------
+Kestrela          neologism           9.00
+Meridian          metaphorical        9.00
+Trueform          compound            9.00
+Aveniq            neologism           8.80
+Beacon            metaphorical        8.80
+Clearframe        compound            8.80
+Compass           metaphorical        8.80
+Kindred           metaphorical        8.80
+Lantern           metaphorical        8.80
+Lumeno            neologism           8.80
+Marivo            neologism           8.80
+Orbita            neologism           8.80
+
+Markdown: out/saas/report.md
+JSON:     out/saas/report.json
+```
+
+The demo client is deterministic, so the same brief produces the same shortlist
+without an API key. Scores come from the local heuristic because offline mode
+does not call a model; a live Grok run replaces them with structured model
+scores.
+
 ## Connecting xAI / Grok
 
 ```bash
