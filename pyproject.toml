@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "brand-namer"
+version = "0.1.0"
+description = "Grok-powered naming studio: brief-driven candidate generation, linguistic scoring, domain checks, and a review-ready shortlist."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Pavel Nesterenko" }]
+keywords = ["naming", "branding", "xai", "grok", "fastapi", "cli"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+dependencies = [
+  "fastapi>=0.110",
+  "uvicorn>=0.27",
+  "openai>=1.40",
+  "pydantic>=2.6",
+  "PyYAML>=6.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "httpx>=0.27"]
+
+[project.scripts]
+brand-namer = "brand_namer.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["brand_namer*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
